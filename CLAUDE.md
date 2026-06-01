@@ -23,16 +23,19 @@ This `CLAUDE.md` only loads automatically inside *this* repo. To use the
 agents across **all** your projects and sessions:
 
 ```bash
-# Install every agent as a native Claude Code subagent (user-level, global)
+# One command makes everything global:
 ./scripts/install.sh --tool claude-code
-
-# This copies the agent definitions into ~/.claude/agents/ so they are
-# available in every project you open with Claude Code.
-
-# To also make THIS roster load globally, link it into your user memory:
-mkdir -p ~/.claude
-cp CLAUDE.md ~/.claude/CLAUDE.md   # or append it to an existing ~/.claude/CLAUDE.md
 ```
+
+That single command:
+
+1. Copies every agent into `~/.claude/agents/` as a native Claude Code
+   subagent — available in every project you open.
+2. Installs **this roster** into your user memory at `~/.claude/CLAUDE.md`
+   (via a non-destructive `@import`, so any existing memory is preserved),
+   so the full lineup loads automatically in every chat and project.
+
+It is idempotent — re-running it after adding agents just refreshes them.
 
 Other tools (Cursor, Copilot, Gemini CLI, Windsurf, Aider, OpenCode, …) are
 supported via `./scripts/convert.sh` then `./scripts/install.sh --tool <name>`.

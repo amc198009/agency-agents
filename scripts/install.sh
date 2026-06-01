@@ -317,6 +317,42 @@ install_claude_code() {
     done < <(find "$REPO_ROOT/$dir" -name "*.md" -type f -print0)
   done
   ok "Claude Code: $count agents -> $dest"
+
+  # Also make the roster global so every Claude session knows the full lineup.
+  install_claude_roster
+}
+
+# Install the CLAUDE.md roster into user-level memory (~/.claude/CLAUDE.md) so
+# it loads automatically in every project and chat. Non-destructive: the roster
+# is copied to its own file and referenced from CLAUDE.md via a memory @import,
+# so any existing user memory is preserved.
+install_claude_roster() {
+  local roster_src="$REPO_ROOT/CLAUDE.md"
+  local claude_home="${HOME}/.claude"
+  local roster_dest="$claude_home/agency-agents-roster.md"
+  local memory="$claude_home/CLAUDE.md"
+  local import_line="@${roster_dest}"
+
+  if [[ ! -f "$roster_src" ]]; then
+    warn "Claude Code: $roster_src not found; skipping global roster install."
+    return 0
+  fi
+
+  mkdir -p "$claude_home"
+  cp "$roster_src" "$roster_dest"
+
+  if [[ -f "$memory" ]]; then
+    if grep -qF "$import_line" "$memory"; then
+      ok "Claude Code: roster already linked in $memory"
+    else
+      printf '\n<!-- The Agency roster (managed by install.sh) -->\n%s\n' "$import_line" >> "$memory"
+      ok "Claude Code: linked roster into existing $memory"
+    fi
+  else
+    printf '# Claude User Memory\n\n<!-- The Agency roster (managed by install.sh) -->\n%s\n' "$import_line" > "$memory"
+    ok "Claude Code: created $memory with global roster"
+  fi
+  dim  "         The full agent roster is now available in every Claude session."
 }
 
 install_copilot() {
