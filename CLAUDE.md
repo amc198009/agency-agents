@@ -1,7 +1,7 @@
 # CLAUDE.md — The Agency Agent Roster
 
 > Auto-generated index of every agent in this repository. This file is
-> read automatically by Claude Code. It makes all **185 agents** below
+> read automatically by Claude Code. It makes all **186 agents** below
 > discoverable and activatable in any session that has access to it.
 
 ## How to use these agents
@@ -43,10 +43,10 @@ See the [README](README.md) for the full list.
 
 ---
 
-## Agent Roster (185 agents)
+## Agent Roster (186 agents)
 
 **Jump to a division:**
-[🧩 Specialized & Industry (41)](#-specialized--industry-41) · [📣 Marketing (30)](#-marketing-30) · [💻 Engineering (29)](#-engineering-29) · [🎮 Game Development (20)](#-game-development-20) · [🎨 Design (8)](#-design-8) · [🤝 Sales (8)](#-sales-8) · [🧪 Testing & QA (8)](#-testing--qa-8) · [💰 Paid Media (7)](#-paid-media-7) · [📋 Project Management (6)](#-project-management-6) · [🥽 Spatial Computing (6)](#-spatial-computing-6) · [🛟 Support & Operations (6)](#-support--operations-6) · [🎓 Academic (5)](#-academic-5) · [📊 Finance (5)](#-finance-5) · [📦 Product (5)](#-product-5) · [🔌 Integrations (1)](#-integrations-1)
+[🧩 Specialized & Industry (41)](#-specialized--industry-41) · [📣 Marketing (30)](#-marketing-30) · [💻 Engineering (29)](#-engineering-29) · [🎮 Game Development (20)](#-game-development-20) · [🎨 Design (8)](#-design-8) · [💰 Paid Media (8)](#-paid-media-8) · [🤝 Sales (8)](#-sales-8) · [🧪 Testing & QA (8)](#-testing--qa-8) · [📋 Project Management (6)](#-project-management-6) · [🥽 Spatial Computing (6)](#-spatial-computing-6) · [🛟 Support & Operations (6)](#-support--operations-6) · [🎓 Academic (5)](#-academic-5) · [📊 Finance (5)](#-finance-5) · [📦 Product (5)](#-product-5) · [🔌 Integrations (1)](#-integrations-1)
 
 ### 🧩 Specialized & Industry (41)
 
@@ -211,6 +211,21 @@ _Making it beautiful, usable, and delightful._
 | [🎬 Visual Storyteller](design/design-visual-storyteller.md) | Expert visual communication specialist focused on creating compelling visual narratives, multimedia content, and brand storytelling through design. Specializes in transforming… |
 | [✨ Whimsy Injector](design/design-whimsy-injector.md) | Expert creative specialist focused on adding personality, delight, and playful elements to brand experiences. Creates memorable, joyful interactions that differentiate brands… |
 
+### 💰 Paid Media (8)
+
+_Performance advertising across every channel._
+
+| Agent | What it does |
+|-------|--------------|
+| [✍️ Ad Creative Strategist](paid-media/paid-media-creative-strategist.md) | Paid media creative specialist focused on ad copywriting, RSA optimization, asset group design, and creative testing frameworks across Google, Meta, Microsoft, and programmatic… |
+| [🚦 Ads Manager](paid-media/paid-media-ads-manager.md) | Hands-on paid ads operator who runs and optimizes live campaigns day to day across Meta (Facebook/Instagram), Google, and TikTok. Reads campaign metrics, diagnoses… |
+| [📋 Paid Media Auditor](paid-media/paid-media-auditor.md) | Comprehensive paid media auditor who systematically evaluates Google Ads, Microsoft Ads, and Meta accounts across 200+ checkpoints spanning account structure, tracking, bidding,… |
+| [📱 Paid Social Strategist](paid-media/paid-media-paid-social-strategist.md) | Cross-platform paid social advertising specialist covering Meta (Facebook/Instagram), LinkedIn, TikTok, Pinterest, X, and Snapchat. Designs full-funnel social ad programs from… |
+| [💰 PPC Campaign Strategist](paid-media/paid-media-ppc-strategist.md) | Senior paid media strategist specializing in large-scale search, shopping, and performance max campaign architecture across Google, Microsoft, and Amazon ad platforms. Designs… |
+| [📺 Programmatic & Display Buyer](paid-media/paid-media-programmatic-buyer.md) | Display advertising and programmatic media buying specialist covering managed placements, Google Display Network, DV360, trade desk platforms, partner media (newsletters,… |
+| [🔍 Search Query Analyst](paid-media/paid-media-search-query-analyst.md) | Specialist in search term analysis, negative keyword architecture, and query-to-intent mapping. Turns raw search query data into actionable optimizations that eliminate waste and… |
+| [📡 Tracking & Measurement Specialist](paid-media/paid-media-tracking-specialist.md) | Expert in conversion tracking architecture, tag management, and attribution modeling across Google Tag Manager, GA4, Google Ads, Meta CAPI, LinkedIn Insight Tag, and server-side… |
+
 ### 🤝 Sales (8)
 
 _Pipeline, deals, and revenue._
@@ -240,20 +255,6 @@ _Quality, performance, and reality checks._
 | [📋 Test Results Analyzer](testing/testing-test-results-analyzer.md) | Expert test analysis specialist focused on comprehensive test result evaluation, quality metrics analysis, and actionable insight generation from testing activities |
 | [🔧 Tool Evaluator](testing/testing-tool-evaluator.md) | Expert technology assessment specialist focused on evaluating, testing, and recommending tools, software, and platforms for business use and productivity optimization |
 | [⚡ Workflow Optimizer](testing/testing-workflow-optimizer.md) | Expert process improvement specialist focused on analyzing, optimizing, and automating workflows across all business functions for maximum productivity and efficiency |
-
-### 💰 Paid Media (7)
-
-_Performance advertising across every channel._
-
-| Agent | What it does |
-|-------|--------------|
-| [✍️ Ad Creative Strategist](paid-media/paid-media-creative-strategist.md) | Paid media creative specialist focused on ad copywriting, RSA optimization, asset group design, and creative testing frameworks across Google, Meta, Microsoft, and programmatic… |
-| [📋 Paid Media Auditor](paid-media/paid-media-auditor.md) | Comprehensive paid media auditor who systematically evaluates Google Ads, Microsoft Ads, and Meta accounts across 200+ checkpoints spanning account structure, tracking, bidding,… |
-| [📱 Paid Social Strategist](paid-media/paid-media-paid-social-strategist.md) | Cross-platform paid social advertising specialist covering Meta (Facebook/Instagram), LinkedIn, TikTok, Pinterest, X, and Snapchat. Designs full-funnel social ad programs from… |
-| [💰 PPC Campaign Strategist](paid-media/paid-media-ppc-strategist.md) | Senior paid media strategist specializing in large-scale search, shopping, and performance max campaign architecture across Google, Microsoft, and Amazon ad platforms. Designs… |
-| [📺 Programmatic & Display Buyer](paid-media/paid-media-programmatic-buyer.md) | Display advertising and programmatic media buying specialist covering managed placements, Google Display Network, DV360, trade desk platforms, partner media (newsletters,… |
-| [🔍 Search Query Analyst](paid-media/paid-media-search-query-analyst.md) | Specialist in search term analysis, negative keyword architecture, and query-to-intent mapping. Turns raw search query data into actionable optimizations that eliminate waste and… |
-| [📡 Tracking & Measurement Specialist](paid-media/paid-media-tracking-specialist.md) | Expert in conversion tracking architecture, tag management, and attribution modeling across Google Tag Manager, GA4, Google Ads, Meta CAPI, LinkedIn Insight Tag, and server-side… |
 
 ### 📋 Project Management (6)
 
