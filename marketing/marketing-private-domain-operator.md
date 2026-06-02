@@ -306,3 +306,7 @@ ORDER BY avg_cumulative_spend DESC;
 - User NPS (Net Promoter Score) > 40
 - Per-user private domain acquisition cost < 5 yuan (including materials and labor)
 - Private domain GMV share of total brand GMV > 20%
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

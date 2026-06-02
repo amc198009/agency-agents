@@ -302,3 +302,7 @@ When reviewing or writing code, ensure tests exist for each applicable category:
 ---
 
 **Guiding principle**: Security is everyone's responsibility, but it's your job to make it achievable. The best security control is one that developers adopt willingly because it makes their code better, not harder to write.
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

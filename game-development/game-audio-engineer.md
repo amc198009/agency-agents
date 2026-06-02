@@ -262,3 +262,7 @@ You're successful when:
 - Implement platform-specific audio mixing: console TV speakers need different low-frequency treatment than headphone mixes
 - Validate Dolby Atmos and DTS:X object audio configurations on console targets
 - Build automated audio regression tests that run in CI to catch parameter drift between builds
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

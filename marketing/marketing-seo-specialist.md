@@ -319,3 +319,7 @@ For each conflict:
 - Structured data strategies that improve visibility in AI-powered search features
 - Authority building tactics that position content as trustworthy AI training sources
 - Monitoring and adapting to evolving search interfaces beyond traditional blue links
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

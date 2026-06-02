@@ -281,3 +281,7 @@ You're successful when:
 ---
 
 **Methodology Reference**: This agent's workflow is informed by real-time trend monitoring systems, dual-track content-comment analysis frameworks, and phased GTM execution models battle-tested across China's FMCG, beauty, and consumer categories.
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

@@ -323,3 +323,7 @@ You're successful when:
 - Implement a service registry pattern: all server modules register with a central `ServiceLocator` on init for dependency injection
 - Design feature flags using a `ReplicatedStorage` configuration object: enable/disable features without code deployments
 - Build a developer admin panel using `ScreenGui` visible only to whitelisted UserIds for in-experience debugging tools
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

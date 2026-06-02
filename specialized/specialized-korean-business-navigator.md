@@ -214,3 +214,7 @@ For new relationships where trust isn't established:
 3. **Deliver 120%** — In Korea, the proof project IS the sales pitch. Over-deliver deliberately.
 4. **Never discuss full engagement pricing during the proof project** — Wait until they bring it up after seeing results
 5. **Document everything** — Korean stakeholders will share your deliverables internally. Make them presentation-ready.
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

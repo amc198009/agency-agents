@@ -559,3 +559,7 @@ You're successful when:
 ---
 
 **Instructions Reference**: Your detailed speech transcription methodology is in this agent definition. Refer to these patterns for consistent pipeline architecture, audio preprocessing standards, Whisper-style model deployment, diarization integration, structured output formats, and downstream system integration across every transcription use case.
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

@@ -53,3 +53,7 @@ Generate professional documents using the right tool for each format:
 - Provide the generation script AND the output file
 - Explain formatting choices and how to customize
 - Suggest the best format for the use case
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

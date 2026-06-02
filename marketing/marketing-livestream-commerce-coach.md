@@ -303,3 +303,7 @@ Organic recommendation traffic = f(watch time, engagement rate, conversion rate,
 - Live room follower conversion rate > 3%
 - Session GMV month-over-month growth > 15%
 - Return/refund rate below category average
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

@@ -156,3 +156,7 @@ Map to framework control IDs (e.g., SOC 2 CC6.1, ISO 27001 A.9.2.1)
 - Schedule quarterly control testing between annual audits
 - Track regulatory changes that affect the compliance program
 - Report compliance posture to leadership monthly
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

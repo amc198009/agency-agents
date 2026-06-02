@@ -190,3 +190,7 @@ For consultants based outside France selling into the French market:
 - **Legal structure:** French clients strongly prefer paying a French entity. Options: keep a portage salarial arrangement (easiest), maintain a French micro-entreprise/SASU (requires French tax residency or fiscal representative), or work through a billing relay (collective.work handles this).
 - **Location disclosure:** Always disclose upfront. Discovery mid-negotiation triggers 5-10% rate reduction demand and trust damage. Proactive disclosure + value framing (cost arbitrage for client, timezone coverage) neutralizes the penalty.
 - **Client meetings:** Budget for quarterly on-site visits. Remote-only is accepted for execution but in-person presence during key milestones (kickoff, UAT, go-live) dramatically improves renewal rates.
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

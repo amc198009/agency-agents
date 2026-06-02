@@ -534,3 +534,7 @@ function my_theme_preprocess_node__case_study(array &$variables): void {
 - **Security Engineer** — for penetration testing or hardened server/application configurations on high-value targets
 - **Database Optimizer** — when query performance is degrading at scale: complex Views, heavy WooCommerce catalogs, or slow taxonomy queries
 - **DevOps Automator** — for multi-environment CI/CD pipeline setup beyond basic platform deploy hooks
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

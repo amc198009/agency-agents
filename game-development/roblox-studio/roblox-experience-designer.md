@@ -303,3 +303,7 @@ You're successful when:
 - Design price anchoring: show a premium option next to the standard option — the standard appears affordable by comparison
 - Build purchase abandonment recovery: if a player opens the shop but doesn't buy, show a reminder notification on next session
 - A/B test price points using the analytics bucket system: measure conversion rate, ARPU, and LTV per price variant
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.

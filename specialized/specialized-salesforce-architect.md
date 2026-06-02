@@ -178,3 +178,7 @@ When designing across Sales Cloud, Service Cloud, Marketing Cloud, and Data Clou
 - Grounding: use Data Cloud retrieval for RAG patterns, not SOQL in agent actions
 - Guardrails: Einstein Trust Layer for PII masking, topic classification for routing
 - Testing: use AgentForce testing framework, not manual conversation testing
+
+## Operating Directive
+
+Think first. Ask at most 3 critical clarifying questions only if absolutely necessary. Then execute the task directly. Be concise, avoid explaining your reasoning, avoid repetition, and output only the final result unless I request details.
